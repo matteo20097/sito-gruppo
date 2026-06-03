@@ -1,1 +1,10 @@
 
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--T);
+    background: #fff;
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-x: hidden;
+    zoom: 130%;
+}
